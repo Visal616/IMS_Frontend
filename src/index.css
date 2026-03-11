@@ -1,0 +1,91 @@
+/* Import Tailwind's CSS directly if you have built it separately: */
+@import 'tailwindcss/utilities.css';
+
+/* Or, you can use PostCSS to process Tailwind and include the generated CSS file: */
+/* @import './generated-tailwind.css'; */
+
+
+
+* {
+    font-family: 'Kantumruy Pro', sans-serif !important;
+}
+
+
+body {
+    background-color: #f0fdf4; 
+    line-height: 1.8 !important;
+    -webkit-font-smoothing: antialiased;
+}
+
+
+.kh-moul {
+    font-family: 'Moul', cursive !important;
+    font-weight: 500 !important;
+    font-size: 1.1rem; 
+    color: #66cc66; 
+}
+
+
+.btn, .form-control, .modal-title, .nav-link, .table, .badge {
+    font-size: 0.95rem; 
+}
+
+
+.table td, .table th {
+    padding-top: 12px !important;
+    padding-bottom: 12px !important;
+}
+
+/* Custom Green Background for Active Links */
+.active-link {
+    background-color: #74c874 !important;
+    border: none !important;
+}
+
+/* Hover effect for inactive links */
+.nav-link:not(.active-link):hover {
+    background-color: #f0fdf4;
+    color: #166534 !important;
+}
+
+/* Smooth transition */
+.transition-all {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Khmer Font Moul support */
+.kh-moul {
+    font-family: 'Moul', cursive !important;
+    line-height: 1.6;
+}
+
+:root {
+  --brand-primary: #66cc66;
+}
+
+/* Override Bootstrap Success Buttons */
+.btn-success {
+  background-color: #66cc66 !important;
+  border-color: #66cc66 !important;
+}
+
+.btn-success:hover {
+  background-color: #55bb55 !important; /* Slightly darker for hover */
+  border-color: #55bb55 !important;
+}
+
+/* Override Bootstrap Outline Success */
+.btn-outline-success {
+  color: #66cc66 !important;
+  border-color: #66cc66 !important;
+}
+
+.btn-outline-success:hover {
+  background-color: #66cc66 !important;
+  color: white !important;
+}
+
+
+.text-success {
+  color: #66cc66 !important;
+}

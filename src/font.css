@@ -1,0 +1,19 @@
+@font-face {
+  font-family: 'KhmerModern';
+  src: url('./assets/fonts/KantumruyPro-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'KhmerModern';
+  src: url('./assets/fonts/KantumruyPro-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Create a utility class */
+.khmer-font {
+  font-family: 'KhmerModern', sans-serif;
+  line-height: 1.8;
+}
